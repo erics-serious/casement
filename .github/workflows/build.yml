@@ -12,7 +12,8 @@ permissions:
 
 jobs:
   build:
-    runs-on: macos-latest
+    # Intel runner: arm64 runners are often short on capacity. The build is universal either way.
+    runs-on: macos-15-intel
     steps:
       - uses: actions/checkout@v7
 
